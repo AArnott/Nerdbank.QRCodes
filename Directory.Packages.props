@@ -7,7 +7,7 @@
     <MicrosoftTestingPlatformVersion>2.5.3</MicrosoftTestingPlatformVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="QRCoder" Version="1.9.0" />
+    <PackageVersion Include="QRCoder" Version="1.10.0" />
     <PackageVersion Include="System.CommandLine" Version="3.0.1" />
   </ItemGroup>
   <ItemGroup Label="Library.Template">
